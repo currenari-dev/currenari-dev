@@ -1,1 +1,1 @@
-Moved away from GitHub. Everything is at currenari.com
+Moved away from GitHub to GitLab
